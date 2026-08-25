@@ -26,10 +26,9 @@ The platform computes one live **Mustaqim Score (%)**, helping users stay steadf
 
 ## 🛠️ Technology Stack
 
-- **Frontend:** HTML5, Tailwind CSS, JavaScript (ES6+), Web Audio API, Lucide Icons
-- **Backend & Data Persistence:** Firebase Authentication, Firestore Database, Python
+- **Frontend:** HTML5, Tailwind CSS, JavaScript,React  
+- **Backend & Data Persistence:** Firebase Authentication, Firestore Database, Python , Node,js
 - **Integrations:** Quran.com Public API
-- **Design System:** Deep Navy (`#0B1F3B`), Gold (`#C9A227`), Emerald accents
 
 ---
 
@@ -55,8 +54,7 @@ The platform computes one live **Mustaqim Score (%)**, helping users stay steadf
 
 | Role | Count | Focus & Responsibilities |
 | ----- | :---: | ----- |
-| **Product & System Lead** | 1 | Architecture, Mustaqim Score algorithm engine, feature roadmap & pitch deck |
-| **Backend & API Developer** | 1 | Firebase Authentication, Firestore persistence layer, external Quran.com API |
+| **Backend & API Developer** | 2 | Firebase Authentication, Firestore persistence layer, external Quran.com API |
 | **Frontend Engineers** | 4 | UI/UX design system, SVG Day Arc animations, Web Audio Tasbeeh, responsive views & modules |
 
 ---
